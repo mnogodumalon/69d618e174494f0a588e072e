@@ -1,0 +1,1 @@
+- Gruß erfassen (gruß_erfassen): vorname[string/text], nachname[string/text], nachricht[string/textarea]
